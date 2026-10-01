@@ -27,3 +27,9 @@ GitHub Action syncs the Wiki
 
 > [!IMPORTANT]
 > Do not use the published Wiki as the long-term editing location. Changes made there can be overwritten by the next automated sync.
+
+> [!WARNING]
+> A significant risk or problem.
+
+> [!NOTE]
+> Useful additional information.

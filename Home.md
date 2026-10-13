@@ -1,6 +1,6 @@
-# SBRC Wiki Demo
+# Wiki Demo
 
-Welcome to the demo SBRC Wiki.
+Welcome to the demo Wiki.
 
 
 ## Start here

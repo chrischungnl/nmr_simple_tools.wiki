@@ -7,7 +7,7 @@
 - [How to contribute](Contributing)
 - [Recent changes](Recent-Changes)
 
-### Demo SBRC WG content
+### Demo content
 - [Example page](Example-Page)
 
 ---
